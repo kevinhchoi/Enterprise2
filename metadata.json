@@ -1,0 +1,6 @@
+{
+  "name": "기업컨설팅 대상업체 현황 정보검색",
+  "description": "고용노동부 재취업지원서비스 기업컨설팅 결과보고서를 위한 AI 기반 기업 분석 데이터 추출, VOC 분석 및 독립 검증 시스템 (v3)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
